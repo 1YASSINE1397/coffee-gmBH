@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="B&J Automaten GmbH – Ihr Partner für moderne Automaten- und Verpflegungslösungen in Chemnitz und ganz Sachsen.">
+    <title>B&J Automaten GmbH – Automatenlösungen in Chemnitz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect x='2' y='2' width='32' height='32' rx='8' fill='%236F4E37'/%3E%3Ctext x='10' y='25' fill='%23FFF8F0' font-size='18' font-weight='bold'%3EBJ%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+    <!-- ========== PRELOADER ========== -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-coffee">
+                <div class="coffee-cup">
+                    <div class="coffee-steam">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="preloader-text">B&J Automaten</div>
+            <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <div class="header-top">
+            <div class="container header-top-inner">
+                <div class="header-top-left">
+                    <span class="header-top-badge">
+                        <span class="pulse-dot"></span>
+                        Jetzt verfügbar in Chemnitz & Sachsen
+                    </span>
+                </div>
+                <div class="header-top-right">
+                    <a href="tel:+4937112345678" class="header-top-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        +49 371 123 456 78
+                    </a>
+                    <a href="mailto:info@bj-automaten.de" class="header-top-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        info@bj-automaten.de
+                    </a>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="container navbar-inner">
+                <a href="#home" class="logo" aria-label="B&J Automaten GmbH">
+                    <div class="logo-mark">
+                        <span>BJ</span>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-name">B&J Automaten</span>
+                        <span class="logo-sub">GmbH · Chemnitz</span>
+                    </div>
+                </a>
+                <div class="nav-menu" id="navMenu">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li class="nav-dropdown">
+                            <a href="#produkte" class="nav-link">
+                                Produkte
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+                            </a>
+                            <div class="dropdown-menu">
+                                <div class="dropdown-inner">
+                                    <a href="#incup" class="dropdown-item">
+                                        <div class="dropdown-icon" style="--c:#6F4E37">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="dropdown-title">InCup-Systeme</span>
+                                            <span class="dropdown-desc">Schnelle Getränkezubereitung</span>
+                                        </div>
+                                    </a>
+                                    <a href="#stand" class="dropdown-item">
+                                        <div class="dropdown-icon" style="--c:#4A2C1A">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="dropdown-title">Standgeräte</span>
+                                            <span class="dropdown-desc">Flexible Lösungen</span>
+                                        </div>
+                                    </a>
+                                    <a href="#kalt" class="dropdown-item">
+                                        <div class="dropdown-icon" style="--c:#4A8B9A">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="5" y1="6" x2="19" y2="6"/><line x1="12" y1="14" x2="12.01" y2="14"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="dropdown-title">Kaltgetränkeautomaten</span>
+                                            <span class="dropdown-desc">Gekühlte Erfrischungen</span>
+                                        </div>
+                                    </a>
+                                    <a href="#snack" class="dropdown-item">
+                                        <div class="dropdown-icon" style="--c:#8B6F47">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="dropdown-title">Snackautomaten</span>
+                                            <span class="dropdown-desc">Verpflegung für zwischendurch</span>
+                                        </div>
+                                    </a>
+                                    <a href="#wasser" class="dropdown-item">
+                                        <div class="dropdown-icon" style="--c:#3A7CA5">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="dropdown-title">Wasserspender</span>
+                                            <span class="dropdown-desc">Frisches Trinkwasser</span>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </li>
+                        <li><a href="#ueber-uns" class="nav-link">Über uns</a></li>
+                        <li><a href="#kontakt" class="nav-link">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="nav-actions">
+                    <a href="#kontakt" class="btn btn-nav">
+                        Kostenlose Beratung
+                    </a>
+                    <button class="hamburger" id="hamburger" aria-label="Menü">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="images/hero.jpg" alt="Premium Coffee Machine in Modern Office" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge reveal" data-delay="0">
+                    <div class="hero-badge-dot"></div>
+                    Premium Automatenlösungen
+                </div>
+                <h1 class="hero-title">
+                    <span class="hero-line reveal" data-delay="100">Exzellenter Service</span>
+                    <span class="hero-line hero-line-accent reveal" data-delay="200">für Ihr Unternehmen</span>
+                </h1>
+                <p class="hero-desc reveal" data-delay="300">
+                    Moderne Getränke- & Verpflegungsautomaten auf höchstem Niveau. 
+                    Wir schaffen Versorgungskonzepte, die optimal auf die Bedürfnisse 
+                    Ihrer Mitarbeitenden und Gäste abgestimmt sind.
+                </p>
+                <div class="hero-btns reveal" data-delay="400">
+                    <a href="#kontakt" class="btn btn-primary">
+                        <span>Kontakt aufnehmen</span>
+                    </a>
+                    <a href="#produkte" class="btn btn-ghost">
+                        <span>Produkte entdecken</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Removed the oversized CSS machine and replaced with sleek overlay cards -->
+            <div class="hero-visual reveal" data-delay="300">
+                <div class="hero-card-stack">
+                    <div class="hero-float-card hfc-1">
+                        <div class="hfc-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <div class="hfc-text">
+                            <strong>Höchste Qualität</strong>
+                            <span>Top Marken</span>
+                        </div>
+                    </div>
+                    <div class="hero-float-card hfc-2">
+                        <div class="hfc-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div class="hfc-text">
+                            <strong>24h Service</strong>
+                            <span>Schnell & Zuverlässig</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-stats">
+            <div class="container">
+                <div class="hero-stats-grid reveal" data-delay="500">
+                    <div class="stat-item">
+                        <span class="stat-num" data-count="500">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Kunden</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-count="15">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Jahre Erfahrung</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-count="1000">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Automaten</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCTS ========== -->
+    <section class="products" id="produkte">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-label">Unser Sortiment</span>
+                <h2 class="section-title">Moderne <span class="text-accent">Produktgruppen</span></h2>
+                <p class="section-desc">Hochwertige Automaten für jeden Bedarf – professionell, zuverlässig und mit elegantem Design.</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- InCup -->
+                <div class="product-card reveal" data-delay="0" id="incup">
+                    <div class="product-visual">
+                        <img src="images/hero.jpg" alt="InCup-Systeme" class="product-img">
+                        <div class="product-badge">Beliebt</div>
+                    </div>
+                    <div class="product-body">
+                        <h3>InCup-Systeme</h3>
+                        <p>Schnelle, saubere und praktische Getränkezubereitung — perfekt für den modernen Arbeitsplatz.</p>
+                        <a href="#kontakt" class="product-cta">Details ansehen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+                    </div>
+                </div>
+                
+                <!-- Standgeräte -->
+                <div class="product-card reveal" data-delay="100" id="stand">
+                    <div class="product-visual">
+                        <img src="images/kalt.jpg" alt="Standgeräte" class="product-img">
+                    </div>
+                    <div class="product-body">
+                        <h3>Standgeräte</h3>
+                        <p>Flexible Lösungen für verschiedene Einsatzbereiche — leistungsstark und platzsparend.</p>
+                        <a href="#kontakt" class="product-cta">Details ansehen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+                    </div>
+                </div>
+                
+                <!-- Kaltgetränke -->
+                <div class="product-card reveal" data-delay="200" id="kalt">
+                    <div class="product-visual">
+                        <img src="images/kalt.jpg" alt="Kaltgetränkeautomaten" class="product-img">
+                    </div>
+                    <div class="product-body">
+                        <h3>Kaltgetränkeautomaten</h3>
+                        <p>Gekühlte Erfrischungen jederzeit verfügbar — für vitale und zufriedene Mitarbeitende.</p>
+                        <a href="#kontakt" class="product-cta">Details ansehen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+                    </div>
+                </div>
+                
+                <!-- Snack -->
+                <div class="product-card reveal" data-delay="300" id="snack">
+                    <div class="product-visual">
+                        <img src="images/snack.jpg" alt="Snackautomaten" class="product-img">
+                    </div>
+                    <div class="product-body">
+                        <h3>Snackautomaten</h3>
+                        <p>Schnelle Verpflegung für zwischendurch — vielfältiges Sortiment für jeden Geschmack.</p>
+                        <a href="#kontakt" class="product-cta">Details ansehen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+                    </div>
+                </div>
+                
+                <!-- Wasser -->
+                <div class="product-card product-card-wide reveal" data-delay="400" id="wasser">
+                    <div class="product-visual">
+                        <img src="images/kalt.jpg" alt="Wasserspender" class="product-img">
+                    </div>
+                    <div class="product-body">
+                        <h3>Wasserspender</h3>
+                        <p>Frisches Trinkwasser für Büro & Betrieb — nachhaltig, hygienisch und immer verfügbar. Erhältlich in Sprudel, Medium oder Still.</p>
+                        <a href="#kontakt" class="product-cta">Details ansehen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about" id="ueber-uns">
+        <div class="container">
+            <div class="about-layout">
+                <div class="about-left reveal-left">
+                    <div class="about-image-block">
+                        <!-- Replaced CSS pattern with real 8k image -->
+                        <div class="about-img-main">
+                            <img src="images/about.jpg" alt="B&J Automaten Team" class="product-img">
+                            <div class="about-img-overlay">
+                                <div class="about-big-number">15+</div>
+                                <div class="about-big-label">Jahre Erfahrung</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-right reveal-right">
+                    <span class="section-label">Über uns</span>
+                    <h2 class="section-title">Ihr professioneller Partner <span class="text-accent">in Chemnitz</span></h2>
+                    <p class="about-intro">
+                        Die <strong>B&J Automaten GmbH</strong> entwickelt individuelle Versorgungskonzepte für Unternehmen, Büros und Betriebe — effizient, hygienisch und passgenau.
+                    </p>
+                    <div class="service-highlight">
+                        <div class="service-highlight-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <div>
+                            <h3>Rundum-Sorglos-Service</h3>
+                            <p>Von der Beratung über die Installation bis zur Wartung und Befüllung — wir kümmern uns um den kompletten Betrieb.</p>
+                        </div>
+                    </div>
+                    <div class="check-grid">
+                        <div class="check-item">
+                            <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+                            <span>Individuelle Beratung</span>
+                        </div>
+                        <div class="check-item">
+                            <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+                            <span>Zuverlässige Wartung</span>
+                        </div>
+                        <div class="check-item">
+                            <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+                            <span>Premium Geräte</span>
+                        </div>
+                        <div class="check-item">
+                            <div class="check-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+                            <span>Faire Konzepte</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY US ========== -->
+    <section class="why" id="warum">
+        <div class="why-bg"></div>
+        <div class="container">
+            <div class="section-head section-head-light reveal">
+                <span class="section-label section-label-light">Ihre Vorteile</span>
+                <h2 class="section-title section-title-light">Warum <span class="text-accent-light">B&J Automaten?</span></h2>
+                <p class="section-desc section-desc-light">Als regionaler Anbieter stehen wir für Qualität, Zuverlässigkeit und persönlichen Service.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card reveal" data-delay="0">
+                    <div class="why-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h4>Qualität</h4>
+                    <p>Nur hochwertige, leistungsstarke Automaten führender Hersteller.</p>
+                </div>
+                <div class="why-card reveal" data-delay="100">
+                    <div class="why-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                    </div>
+                    <h4>Zuverlässigkeit</h4>
+                    <p>Pünktlicher Service und schnelle Reaktionszeiten.</p>
+                </div>
+                <div class="why-card reveal" data-delay="200">
+                    <div class="why-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h4>Service</h4>
+                    <p>Individuelle Betreuung und maßgeschneiderte Konzepte.</p>
+                </div>
+                <div class="why-card reveal" data-delay="300">
+                    <div class="why-card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h4>Regional</h4>
+                    <p>Vor Ort in Chemnitz und ganz Sachsen für Sie da.</p>
+                </div>
+            </div>
+            <div class="why-bottom reveal" data-delay="400">
+                <a href="#kontakt" class="btn btn-white">
+                    <span>Jetzt anfragen</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact" id="kontakt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-label">Kontakt</span>
+                <h2 class="section-title">Wir sind <span class="text-accent">für Sie da</span></h2>
+                <p class="section-desc">Wir beraten Sie gerne persönlich zu Ihren individuellen Automatenlösungen.</p>
+            </div>
+            <div class="contact-layout">
+                <div class="contact-info reveal-left">
+                    <div class="contact-info-card">
+                        <div class="cic-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>B&J Automaten GmbH<br>Musterstraße 12, 09111 Chemnitz</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="cic-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <h4>Telefon</h4>
+                            <p><a href="tel:+4937112345678">+49 371 123 456 78</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="cic-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </div>
+                        <div>
+                            <h4>E-Mail</h4>
+                            <p><a href="mailto:info@bj-automaten.de">info@bj-automaten.de</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap reveal-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="c_name">Name *</label>
+                                <input type="text" id="c_name" name="name" placeholder="Max Mustermann" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="c_company">Unternehmen</label>
+                                <input type="text" id="c_company" name="company" placeholder="Firma GmbH">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="c_email">E-Mail *</label>
+                                <input type="email" id="c_email" name="email" placeholder="max@firma.de" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="c_phone">Telefon</label>
+                                <input type="tel" id="c_phone" name="phone" placeholder="+49 123 456 789">
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="c_msg">Ihre Nachricht *</label>
+                            <textarea id="c_msg" name="message" rows="4" placeholder="Wie können wir helfen?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                            <span>Nachricht senden</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="logo logo-footer">
+                        <div class="logo-mark"><span>BJ</span></div>
+                        <div class="logo-text">
+                            <span class="logo-name">B&J Automaten</span>
+                        </div>
+                    </a>
+                    <p>Ihr Partner für moderne Automaten- und Verpflegungslösungen in Chemnitz und ganz Sachsen.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#produkte">Produkte</a></li>
+                        <li><a href="#ueber-uns">Über uns</a></li>
+                        <li><a href="#kontakt">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Produkte</h4>
+                    <ul>
+                        <li><a href="#incup">InCup-Systeme</a></li>
+                        <li><a href="#stand">Standgeräte</a></li>
+                        <li><a href="#kalt">Kaltgetränke</a></li>
+                        <li><a href="#snack">Snackautomaten</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 B&J Automaten GmbH. Alle Rechte vorbehalten.</p>
+                <div class="footer-legal">
+                    <a href="#">Impressum</a>
+                    <a href="#">Datenschutz</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <button class="btt" id="btt" aria-label="Nach oben">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
